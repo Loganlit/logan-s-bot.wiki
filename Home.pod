@@ -1,0 +1,1 @@
+=head2 Welcome to the logan-s-bot wiki! Hi my name is Logan and i am bad at making bot,s
